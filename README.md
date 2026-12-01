@@ -65,6 +65,15 @@ I also had a problem where the Muskrat kept falling over and spinning. I fixed i
 - Drew a breakdown of the GameObjects, their Components, and how they connect (the Cat kicks Items, and Items tell the UI, which keeps a List of required items).
 - Forked and cloned the 2D final project.
 
+### W10
+**Activity 1: Planning the final** (Table 17, 2D final)
+- Google Drawing: https://docs.google.com/drawings/d/1VueSXfJZ0j5FzOOxjB7xZqciDOqmqtCt-GzcSZzlKcw/edit
+- I updated my breakdown for the item rarity system. Each item (Kickable.cs) will have an enum Rarity: Common, Uncommon, or Rare. When an item is kicked, it calls Kicked(item, rarity) on the GameController, which uses a switch on the rarity to add common, uncommon, or rare points and calls UpdatePointsText() on the HUD. At the end, EndGame() multiplies the points by each rarity's multiplier and shows them on the Game Over UI.
+
+**Activity 2: Work on final**
+- Updated my breakdown drawing for the rarity system.
+- Decided which rarity each item will have.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
